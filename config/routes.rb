@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  devise_for :users
   get "configurations/android_v1"
   resources :posts
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
